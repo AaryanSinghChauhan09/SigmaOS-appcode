@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-appcode — CLI over the Appcode entity store.
 //!
 //! Commands per entity (project (Project), workspace (Workspace)):

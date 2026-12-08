@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-appcode: JetBrains AppCode IDE model.
 //!
 //! Real implementation: projects, workspaces, validation.
