@@ -1,6 +1,6 @@
 ---
 name: sigmaos-appcode-maintenance
-description: Maintain SigmaOS-appcode (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-appcode (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-appcode Maintenance & Parity Skill
