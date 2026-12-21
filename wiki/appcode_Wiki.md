@@ -1,6 +1,6 @@
 # SigmaOS-appcode Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+JetBrains AppCode IDE model
 
 ## Component contract
 
