@@ -7,7 +7,7 @@ description = "JetBrains AppCode IDE model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-appcode"]
 depends_on = []
 
 [maturity]
