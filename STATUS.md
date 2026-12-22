@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** JetBrains AppCode IDE model.
+- **Description:** JetBrains AppCode IDE model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-appcode` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
