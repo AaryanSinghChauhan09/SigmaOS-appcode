@@ -4,7 +4,7 @@ JetBrains AppCode IDE model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-appcode`
 - **Maturity:** Implemented
 - **Language:** rust
 
